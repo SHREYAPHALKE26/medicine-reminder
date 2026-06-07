@@ -27,7 +27,7 @@ The project focuses on improving medication management through a simple and user
 
 ### Backend
 
-* Java / Kotlin
+* Java
 
 ### Development Tool
 
@@ -35,7 +35,7 @@ The project focuses on improving medication management through a simple and user
 
 ### Database
 
-* SQLite / Firebase (if used)
+* Firebase 
 
 ---
 
